@@ -1,0 +1,40 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="72" height="72" viewBox="0 0 72 72" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Currency Flag" filter="url(#filter0_d_0_214)">
+<g clip-path="url(#clip0_0_214)">
+<g id="Flag" clip-path="url(#clip1_0_214)">
+<path id="Vector" d="M60 4H12V52H60V4Z" fill="#003399"/>
+<path id="Vector_2" d="M50 30.3C51.2703 30.3 52.3 29.2703 52.3 28C52.3 26.7297 51.2703 25.7 50 25.7C48.7297 25.7 47.7 26.7297 47.7 28C47.7 29.2703 48.7297 30.3 50 30.3Z" fill="#FFCC00"/>
+<path id="Vector_3" d="M48.12 37.3C49.3903 37.3 50.42 36.2703 50.42 35C50.42 33.7297 49.3903 32.7 48.12 32.7C46.8497 32.7 45.82 33.7297 45.82 35C45.82 36.2703 46.8497 37.3 48.12 37.3Z" fill="#FFCC00"/>
+<path id="Vector_4" d="M43 42.42C44.2703 42.42 45.3 41.3903 45.3 40.12C45.3 38.8497 44.2703 37.82 43 37.82C41.7297 37.82 40.7 38.8497 40.7 40.12C40.7 41.3903 41.7297 42.42 43 42.42Z" fill="#FFCC00"/>
+<path id="Vector_5" d="M36 44.3C37.2703 44.3 38.3 43.2703 38.3 42C38.3 40.7297 37.2703 39.7 36 39.7C34.7297 39.7 33.7 40.7297 33.7 42C33.7 43.2703 34.7297 44.3 36 44.3Z" fill="#FFCC00"/>
+<path id="Vector_6" d="M29 42.42C30.2703 42.42 31.3 41.3903 31.3 40.12C31.3 38.8497 30.2703 37.82 29 37.82C27.7297 37.82 26.7 38.8497 26.7 40.12C26.7 41.3903 27.7297 42.42 29 42.42Z" fill="#FFCC00"/>
+<path id="Vector_7" d="M23.88 37.3C25.1503 37.3 26.18 36.2703 26.18 35C26.18 33.7297 25.1503 32.7 23.88 32.7C22.6097 32.7 21.58 33.7297 21.58 35C21.58 36.2703 22.6097 37.3 23.88 37.3Z" fill="#FFCC00"/>
+<path id="Vector_8" d="M22 30.3C23.2703 30.3 24.3 29.2703 24.3 28C24.3 26.7297 23.2703 25.7 22 25.7C20.7297 25.7 19.7 26.7297 19.7 28C19.7 29.2703 20.7297 30.3 22 30.3Z" fill="#FFCC00"/>
+<path id="Vector_9" d="M23.88 23.3C25.1503 23.3 26.18 22.2703 26.18 21C26.18 19.7297 25.1503 18.7 23.88 18.7C22.6097 18.7 21.58 19.7297 21.58 21C21.58 22.2703 22.6097 23.3 23.88 23.3Z" fill="#FFCC00"/>
+<path id="Vector_10" d="M29 18.18C30.2703 18.18 31.3 17.1503 31.3 15.88C31.3 14.6097 30.2703 13.58 29 13.58C27.7297 13.58 26.7 14.6097 26.7 15.88C26.7 17.1503 27.7297 18.18 29 18.18Z" fill="#FFCC00"/>
+<path id="Vector_11" d="M36 16.3C37.2703 16.3 38.3 15.2703 38.3 14C38.3 12.7297 37.2703 11.7 36 11.7C34.7297 11.7 33.7 12.7297 33.7 14C33.7 15.2703 34.7297 16.3 36 16.3Z" fill="#FFCC00"/>
+<path id="Vector_12" d="M43 18.18C44.2703 18.18 45.3 17.1503 45.3 15.88C45.3 14.6097 44.2703 13.58 43 13.58C41.7297 13.58 40.7 14.6097 40.7 15.88C40.7 17.1503 41.7297 18.18 43 18.18Z" fill="#FFCC00"/>
+<path id="Vector_13" d="M48.12 23.3C49.3903 23.3 50.42 22.2703 50.42 21C50.42 19.7297 49.3903 18.7 48.12 18.7C46.8497 18.7 45.82 19.7297 45.82 21C45.82 22.2703 46.8497 23.3 48.12 23.3Z" fill="#FFCC00"/>
+</g>
+<circle id="Ring" cx="36" cy="28" r="23.5" stroke="black" stroke-opacity="0.08"/>
+</g>
+</g>
+<defs>
+<filter id="filter0_d_0_214" x="0" y="0" width="72" height="72" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feMorphology radius="8" operator="erode" in="SourceAlpha" result="effect1_dropShadow_0_214"/>
+<feOffset dy="8"/>
+<feGaussianBlur stdDeviation="10"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.15 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_0_214"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_0_214" result="shape"/>
+</filter>
+<clipPath id="clip0_0_214">
+<rect x="12" y="4" width="48" height="48" rx="24" fill="white"/>
+</clipPath>
+<clipPath id="clip1_0_214">
+<rect width="48" height="48" fill="white" transform="translate(12 4)"/>
+</clipPath>
+</defs>
+</svg>

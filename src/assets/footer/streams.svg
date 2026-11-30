@@ -1,0 +1,21 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="1264" height="250" viewBox="0 0 1264 250" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Streams" clip-path="url(#clip0_0_344)">
+<path id="Vector" d="M0 225C442.4 225 632 155 1114 155" stroke-width="22" stroke-linecap="round" stroke="url(#paint0_linear_0_344)"/>
+<path id="Vector_2" d="M0 37.5C442.4 37.5 632 155 1114 155" stroke-width="22" stroke-linecap="round" stroke="url(#paint1_linear_0_344)"/>
+</g>
+<defs>
+<linearGradient id="paint0_linear_0_344" x1="0" y1="-2.15258e-05" x2="1264" y2="-2.15258e-05" gradientUnits="userSpaceOnUse">
+<stop stop-color="#E4E4E8" stop-opacity="0"/>
+<stop offset="0.35" stop-color="#E4E4E8"/>
+<stop offset="1" stop-color="#D6D6DB"/>
+</linearGradient>
+<linearGradient id="paint1_linear_0_344" x1="0" y1="-1.74325e-05" x2="1264" y2="-1.74325e-05" gradientUnits="userSpaceOnUse">
+<stop stop-color="#27A936" stop-opacity="0"/>
+<stop offset="0.35" stop-color="#27A936" stop-opacity="0.85"/>
+<stop offset="1" stop-color="#27A936"/>
+</linearGradient>
+<clipPath id="clip0_0_344">
+<rect width="1264" height="250" fill="white"/>
+</clipPath>
+</defs>
+</svg>

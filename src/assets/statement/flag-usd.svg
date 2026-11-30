@@ -1,0 +1,23 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="46" height="46" viewBox="0 0 46 46" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Currency Flag">
+<g clip-path="url(#clip0_0_203)">
+<g id="Flag">
+<path id="Vector" d="M46 0H0V46H46V0Z" fill="white"/>
+<path id="Vector_2" d="M46 0H0V3.53817H46V0Z" fill="#B22234"/>
+<path id="Vector_3" d="M46 7.07633H0V10.6145H46V7.07633Z" fill="#B22234"/>
+<path id="Vector_4" d="M46 14.1546H0V17.6927H46V14.1546Z" fill="#B22234"/>
+<path id="Vector_5" d="M46 21.2309H0V24.7691H46V21.2309Z" fill="#B22234"/>
+<path id="Vector_6" d="M46 28.3073H0V31.8454H46V28.3073Z" fill="#B22234"/>
+<path id="Vector_7" d="M46 35.3855H0V38.9237H46V35.3855Z" fill="#B22234"/>
+<path id="Vector_8" d="M46 42.4618H0V46H46V42.4618Z" fill="#B22234"/>
+<path id="Vector_9" d="M21.0833 0H0V24.7633H21.0833V0Z" fill="#3C3B6E"/>
+</g>
+<circle id="Ring" cx="23" cy="23" r="22.5" stroke="black" stroke-opacity="0.08"/>
+</g>
+</g>
+<defs>
+<clipPath id="clip0_0_203">
+<rect width="46" height="46" rx="23" fill="white"/>
+</clipPath>
+</defs>
+</svg>

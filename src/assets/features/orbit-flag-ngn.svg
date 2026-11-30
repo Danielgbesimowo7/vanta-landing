@@ -1,0 +1,30 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="80" height="80" viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Currency Flag" filter="url(#filter0_d_0_191)">
+<g clip-path="url(#clip0_0_191)">
+<g id="Flag" clip-path="url(#clip1_0_191)">
+<path id="Vector" d="M68 4H12V60H68V4Z" fill="white"/>
+<path id="Vector_2" d="M30.6667 4H12V60H30.6667V4Z" fill="#008751"/>
+<path id="Vector_3" d="M68 4H49.3333V60H68V4Z" fill="#008751"/>
+</g>
+<circle id="Ring" cx="40" cy="32" r="27.5" stroke="black" stroke-opacity="0.08"/>
+</g>
+</g>
+<defs>
+<filter id="filter0_d_0_191" x="0" y="0" width="80" height="80" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feMorphology radius="8" operator="erode" in="SourceAlpha" result="effect1_dropShadow_0_191"/>
+<feOffset dy="8"/>
+<feGaussianBlur stdDeviation="10"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.15 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_0_191"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_0_191" result="shape"/>
+</filter>
+<clipPath id="clip0_0_191">
+<rect x="12" y="4" width="56" height="56" rx="28" fill="white"/>
+</clipPath>
+<clipPath id="clip1_0_191">
+<rect width="56" height="56" fill="white" transform="translate(12 4)"/>
+</clipPath>
+</defs>
+</svg>

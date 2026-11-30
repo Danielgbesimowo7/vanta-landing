@@ -1,0 +1,17 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="46" height="46" viewBox="0 0 46 46" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Currency Flag">
+<g clip-path="url(#clip0_0_163)">
+<g id="Flag">
+<path id="Vector" d="M46 0H0V46H46V0Z" fill="white"/>
+<path id="Vector_2" d="M15.3333 0H0V46H15.3333V0Z" fill="#008751"/>
+<path id="Vector_3" d="M46 0H30.6667V46H46V0Z" fill="#008751"/>
+</g>
+<circle id="Ring" cx="23" cy="23" r="22.5" stroke="black" stroke-opacity="0.08"/>
+</g>
+</g>
+<defs>
+<clipPath id="clip0_0_163">
+<rect width="46" height="46" rx="23" fill="white"/>
+</clipPath>
+</defs>
+</svg>
